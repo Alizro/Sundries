@@ -78,6 +78,8 @@
             - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/12-封闭/02-Chapter 2 "Chapter 2")
             - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/12-封闭/03-Chapter 3 "Chapter 3")
             - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/12-封闭/04-Chapter 4 "Chapter 4")
+            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/12-封闭/05-Chapter 5 "Chapter 5")
+            - [Chapter 6](?file=04-现代/01-祝烛岑/01-现代/12-封闭/06-Chapter 6 "Chapter 6")
     - **过去**
         - **发烧**
             - [Chapter 1](?file=04-现代/01-祝烛岑/02-过去/01-发烧/01-Chapter 1 "Chapter 1")
