@@ -17,153 +17,163 @@
 - **梅子林**
 
 ##### 现代
-- **祝烛岑**
-    - **现代**
-        - **失眠**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/01-失眠/01-Chapter 1 "Chapter 1")
-        - **头牌**
-            - [Chapter 1（R）](?file=04-现代/01-祝烛岑/01-现代/02-头牌/01-Chapter 1（R） "Chapter 1（R）")
-            - [Chapter 2（R）](?file=04-现代/01-祝烛岑/01-现代/02-头牌/02-Chapter 2（R） "Chapter 2（R）")
-        - **内脏**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/03-内脏/01-Chapter 1 "Chapter 1")
-        - **笼囚禁**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/04-笼囚禁/01-Chapter 1 "Chapter 1")
+- **三人**
+    - **失眠**
+        - [停跳](?file=04-现代/01-三人/01-失眠/01-停跳 "停跳")
+    - **头牌**
+        - [现代1（R）](?file=04-现代/01-三人/02-头牌/01-现代1（R） "现代1（R）")
+        - [现代2（R）](?file=04-现代/01-三人/02-头牌/02-现代2（R） "现代2（R）")
+        - [过去1（R）](?file=04-现代/01-三人/02-头牌/03-过去1（R） "过去1（R）")
+    - **内脏**
+        - [口器](?file=04-现代/01-三人/03-内脏/01-口器 "口器")
+    - **被捕**
         - **人彘**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/05-人彘/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/05-人彘/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/05-人彘/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/05-人彘/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/05-人彘/05-Chapter 5 "Chapter 5")
-            - [Chapter 6（R）](?file=04-现代/01-祝烛岑/01-现代/05-人彘/06-Chapter 6（R） "Chapter 6（R）")
-            - [Chapter 7](?file=04-现代/01-祝烛岑/01-现代/05-人彘/07-Chapter 7 "Chapter 7")
-            - [Chapter 8](?file=04-现代/01-祝烛岑/01-现代/05-人彘/08-Chapter 8 "Chapter 8")
-            - [Chapter 9（R）](?file=04-现代/01-祝烛岑/01-现代/05-人彘/09-Chapter 9（R） "Chapter 9（R）")
-            - [Chapter 10（R）](?file=04-现代/01-祝烛岑/01-现代/05-人彘/10-Chapter 10（R） "Chapter 10（R）")
-            - [Chapter 11（R）](?file=04-现代/01-祝烛岑/01-现代/05-人彘/11-Chapter 11（R） "Chapter 11（R）")
-        - **舌烙印**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/05-Chapter 5 "Chapter 5")
-            - [Chapter 6](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/06-Chapter 6 "Chapter 6")
-            - [Chapter 7](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/07-Chapter 7 "Chapter 7")
-            - [Chapter 8](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/08-Chapter 8 "Chapter 8")
-            - [Chapter 9](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/09-Chapter 9 "Chapter 9")
-            - [Chapter 10](?file=04-现代/01-祝烛岑/01-现代/06-舌烙印/10-Chapter 10 "Chapter 10")
-        - **精神操控**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/05-Chapter 5 "Chapter 5")
-            - [Chapter 6](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/06-Chapter 6 "Chapter 6")
-            - [Chapter 7](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/07-Chapter 7 "Chapter 7")
-            - [Chapter 8](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/08-Chapter 8 "Chapter 8")
-            - [Chapter 9](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/09-Chapter 9 "Chapter 9")
-            - [Chapter 10](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/10-Chapter 10 "Chapter 10")
-            - [Chapter 11](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/11-Chapter 11 "Chapter 11")
-            - [Chapter 12](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/12-Chapter 12 "Chapter 12")
-            - [Chapter 13](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/13-Chapter 13 "Chapter 13")
-            - [Chapter 14](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/14-Chapter 14 "Chapter 14")
-            - [Chapter 15](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/15-Chapter 15 "Chapter 15")
-            - [Chapter 16](?file=04-现代/01-祝烛岑/01-现代/07-精神操控/16-Chapter 16 "Chapter 16")
-        - **应激**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/08-应激/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/08-应激/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/08-应激/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/08-应激/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/08-应激/05-Chapter 5 "Chapter 5")
-            - [Chapter 6](?file=04-现代/01-祝烛岑/01-现代/08-应激/06-Chapter 6 "Chapter 6")
-            - [Chapter 7](?file=04-现代/01-祝烛岑/01-现代/08-应激/07-Chapter 7 "Chapter 7")
-            - [Chapter 8](?file=04-现代/01-祝烛岑/01-现代/08-应激/08-Chapter 8 "Chapter 8")
-            - [Chapter 9](?file=04-现代/01-祝烛岑/01-现代/08-应激/09-Chapter 9 "Chapter 9")
-            - [Chapter 10](?file=04-现代/01-祝烛岑/01-现代/08-应激/10-Chapter 10 "Chapter 10")
-            - [Chapter 11](?file=04-现代/01-祝烛岑/01-现代/08-应激/11-Chapter 11 "Chapter 11")
-            - [Chapter 12](?file=04-现代/01-祝烛岑/01-现代/08-应激/12-Chapter 12 "Chapter 12")
-            - [Chapter 13](?file=04-现代/01-祝烛岑/01-现代/08-应激/13-Chapter 13 "Chapter 13")
+            - [人彘1](?file=04-现代/01-三人/04-被捕/01-人彘/01-人彘1 "人彘1")
+            - [人彘2](?file=04-现代/01-三人/04-被捕/01-人彘/02-人彘2 "人彘2")
+            - [人彘3](?file=04-现代/01-三人/04-被捕/01-人彘/03-人彘3 "人彘3")
+            - [人彘4](?file=04-现代/01-三人/04-被捕/01-人彘/04-人彘4 "人彘4")
+            - [人彘 5](?file=04-现代/01-三人/04-被捕/01-人彘/05-人彘 5 "人彘 5")
+            - [人彘6（R）](?file=04-现代/01-三人/04-被捕/01-人彘/06-人彘6（R） "人彘6（R）")
+            - [人彘7](?file=04-现代/01-三人/04-被捕/01-人彘/07-人彘7 "人彘7")
+            - [人彘8](?file=04-现代/01-三人/04-被捕/01-人彘/08-人彘8 "人彘8")
+            - [人彘9（R）](?file=04-现代/01-三人/04-被捕/01-人彘/09-人彘9（R） "人彘9（R）")
+            - [人彘10（R）](?file=04-现代/01-三人/04-被捕/01-人彘/10-人彘10（R） "人彘10（R）")
+            - [人彘11（R）](?file=04-现代/01-三人/04-被捕/01-人彘/11-人彘11（R） "人彘11（R）")
+        - **笼子**
+            - [笼子1](?file=04-现代/01-三人/04-被捕/02-笼子/01-笼子1 "笼子1")
+        - **镇压**
+            - [镇压·过去1](?file=04-现代/01-三人/04-被捕/03-镇压/01-镇压·过去1 "镇压·过去1")
+            - [镇压·过去2](?file=04-现代/01-三人/04-被捕/03-镇压/02-镇压·过去2 "镇压·过去2")
+            - [镇压·过去3](?file=04-现代/01-三人/04-被捕/03-镇压/03-镇压·过去3 "镇压·过去3")
+            - [镇压·过去4](?file=04-现代/01-三人/04-被捕/03-镇压/04-镇压·过去4 "镇压·过去4")
+            - [镇压·过去5](?file=04-现代/01-三人/04-被捕/03-镇压/05-镇压·过去5 "镇压·过去5")
+            - [镇压·过去6](?file=04-现代/01-三人/04-被捕/03-镇压/06-镇压·过去6 "镇压·过去6")
+            - [镇压1](?file=04-现代/01-三人/04-被捕/03-镇压/07-镇压1 "镇压1")
+            - [镇压2](?file=04-现代/01-三人/04-被捕/03-镇压/08-镇压2 "镇压2")
+            - [镇压3](?file=04-现代/01-三人/04-被捕/03-镇压/09-镇压3 "镇压3")
         - **五感**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/09-五感/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/09-五感/02-Chapter 2 "Chapter 2")
-        - **直播**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/10-直播/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/10-直播/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/10-直播/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/10-直播/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/10-直播/05-Chapter 5 "Chapter 5")
+            - [五感1](?file=04-现代/01-三人/04-被捕/04-五感/01-五感1 "五感1")
+            - [五感2](?file=04-现代/01-三人/04-被捕/04-五感/02-五感2 "五感2")
         - **伤病**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/11-伤病/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/11-伤病/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/11-伤病/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/11-伤病/04-Chapter 4 "Chapter 4")
-        - **封闭**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/12-封闭/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/12-封闭/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/12-封闭/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/12-封闭/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/12-封闭/05-Chapter 5 "Chapter 5")
-            - [Chapter 6](?file=04-现代/01-祝烛岑/01-现代/12-封闭/06-Chapter 6 "Chapter 6")
+            - [受伤1](?file=04-现代/01-三人/04-被捕/05-伤病/01-受伤1 "受伤1")
+            - [雨中1](?file=04-现代/01-三人/04-被捕/05-伤病/02-雨中1 "雨中1")
+            - [雨中2](?file=04-现代/01-三人/04-被捕/05-伤病/03-雨中2 "雨中2")
+            - [穿透1](?file=04-现代/01-三人/04-被捕/05-伤病/04-穿透1 "穿透1")
         - **拆解**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/13-拆解/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/13-拆解/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/13-拆解/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/13-拆解/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/13-拆解/05-Chapter 5 "Chapter 5")
-            - [Chapter 6](?file=04-现代/01-祝烛岑/01-现代/13-拆解/06-Chapter 6 "Chapter 6")
-            - [Chapter 7](?file=04-现代/01-祝烛岑/01-现代/13-拆解/07-Chapter 7 "Chapter 7")
-            - [Chapter 8](?file=04-现代/01-祝烛岑/01-现代/13-拆解/08-Chapter 8 "Chapter 8")
-            - [Chapter 9](?file=04-现代/01-祝烛岑/01-现代/13-拆解/09-Chapter 9 "Chapter 9")
-            - [Chapter 10](?file=04-现代/01-祝烛岑/01-现代/13-拆解/10-Chapter 10 "Chapter 10")
-        - **习惯**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/14-习惯/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/14-习惯/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/14-习惯/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/01-现代/14-习惯/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/01-现代/14-习惯/05-Chapter 5 "Chapter 5")
-            - [Chapter 6](?file=04-现代/01-祝烛岑/01-现代/14-习惯/06-Chapter 6 "Chapter 6")
+            - [Chapter 1](?file=04-现代/01-三人/04-被捕/06-拆解/01-Chapter 1 "Chapter 1")
+            - [Chapter 2](?file=04-现代/01-三人/04-被捕/06-拆解/02-Chapter 2 "Chapter 2")
+            - [Chapter 3](?file=04-现代/01-三人/04-被捕/06-拆解/03-Chapter 3 "Chapter 3")
+            - [Chapter 4](?file=04-现代/01-三人/04-被捕/06-拆解/04-Chapter 4 "Chapter 4")
+            - [Chapter 5](?file=04-现代/01-三人/04-被捕/06-拆解/05-Chapter 5 "Chapter 5")
+            - [Chapter 6](?file=04-现代/01-三人/04-被捕/06-拆解/06-Chapter 6 "Chapter 6")
+            - [Chapter 7](?file=04-现代/01-三人/04-被捕/06-拆解/07-Chapter 7 "Chapter 7")
+            - [Chapter 8](?file=04-现代/01-三人/04-被捕/06-拆解/08-Chapter 8 "Chapter 8")
+            - [Chapter 9](?file=04-现代/01-三人/04-被捕/06-拆解/09-Chapter 9 "Chapter 9")
+            - [Chapter 10](?file=04-现代/01-三人/04-被捕/06-拆解/10-Chapter 10 "Chapter 10")
+            - [Chapter 11](?file=04-现代/01-三人/04-被捕/06-拆解/11-Chapter 11 "Chapter 11")
+            - [Chapter 12](?file=04-现代/01-三人/04-被捕/06-拆解/12-Chapter 12 "Chapter 12")
+            - [Chapter 13](?file=04-现代/01-三人/04-被捕/06-拆解/13-Chapter 13 "Chapter 13")
         - **溺水**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/15-溺水/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/15-溺水/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/15-溺水/03-Chapter 3 "Chapter 3")
-        - **忍痛**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/16-忍痛/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/16-忍痛/02-Chapter 2 "Chapter 2")
-        - **镇压**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/17-镇压/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/01-现代/17-镇压/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/01-现代/17-镇压/03-Chapter 3 "Chapter 3")
-        - **囚禁**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/18-囚禁/01-Chapter 1 "Chapter 1")
+            - [直播1](?file=04-现代/01-三人/04-被捕/07-溺水/01-直播1 "直播1")
+            - [直播2](?file=04-现代/01-三人/04-被捕/07-溺水/02-直播2 "直播2")
+            - [落水1](?file=04-现代/01-三人/04-被捕/07-溺水/03-落水1 "落水1")
+            - [落水2](?file=04-现代/01-三人/04-被捕/07-溺水/04-落水2 "落水2")
+            - [落水3](?file=04-现代/01-三人/04-被捕/07-溺水/05-落水3 "落水3")
+            - [水箱1](?file=04-现代/01-三人/04-被捕/07-溺水/06-水箱1 "水箱1")
+    - **PTSD**
+        - **应激**
+            - [Chapter 1](?file=04-现代/01-三人/05-PTSD/01-应激/01-Chapter 1 "Chapter 1")
+            - [Chapter 2](?file=04-现代/01-三人/05-PTSD/01-应激/02-Chapter 2 "Chapter 2")
+            - [Chapter 3](?file=04-现代/01-三人/05-PTSD/01-应激/03-Chapter 3 "Chapter 3")
+            - [Chapter 4](?file=04-现代/01-三人/05-PTSD/01-应激/04-Chapter 4 "Chapter 4")
+            - [Chapter 5](?file=04-现代/01-三人/05-PTSD/01-应激/05-Chapter 5 "Chapter 5")
+            - [Chapter 6](?file=04-现代/01-三人/05-PTSD/01-应激/06-Chapter 6 "Chapter 6")
+            - [Chapter 7](?file=04-现代/01-三人/05-PTSD/01-应激/07-Chapter 7 "Chapter 7")
+            - [Chapter 8](?file=04-现代/01-三人/05-PTSD/01-应激/08-Chapter 8 "Chapter 8")
+            - [Chapter 9](?file=04-现代/01-三人/05-PTSD/01-应激/09-Chapter 9 "Chapter 9")
+            - [Chapter 10](?file=04-现代/01-三人/05-PTSD/01-应激/10-Chapter 10 "Chapter 10")
+            - [Chapter 11](?file=04-现代/01-三人/05-PTSD/01-应激/11-Chapter 11 "Chapter 11")
+            - [Chapter 12](?file=04-现代/01-三人/05-PTSD/01-应激/12-Chapter 12 "Chapter 12")
+            - [Chapter 13](?file=04-现代/01-三人/05-PTSD/01-应激/13-Chapter 13 "Chapter 13")
+        - **封闭**
+            - [Chapter 1](?file=04-现代/01-三人/05-PTSD/02-封闭/01-Chapter 1 "Chapter 1")
+            - [Chapter 2](?file=04-现代/01-三人/05-PTSD/02-封闭/02-Chapter 2 "Chapter 2")
+            - [Chapter 3](?file=04-现代/01-三人/05-PTSD/02-封闭/03-Chapter 3 "Chapter 3")
+            - [Chapter 4](?file=04-现代/01-三人/05-PTSD/02-封闭/04-Chapter 4 "Chapter 4")
+            - [Chapter 5](?file=04-现代/01-三人/05-PTSD/02-封闭/05-Chapter 5 "Chapter 5")
+            - [Chapter 6](?file=04-现代/01-三人/05-PTSD/02-封闭/06-Chapter 6 "Chapter 6")
         - **抗拒睡眠**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/01-现代/19-抗拒睡眠/01-Chapter 1 "Chapter 1")
-    - **过去**
-        - **发烧**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/02-过去/01-发烧/01-Chapter 1 "Chapter 1")
-        - **头牌**
-            - [Chapter 1（R）](?file=04-现代/01-祝烛岑/02-过去/02-头牌/01-Chapter 1（R） "Chapter 1（R）")
-        - **非分**
-            - [Chapter 1（R）](?file=04-现代/01-祝烛岑/02-过去/03-非分/01-Chapter 1（R） "Chapter 1（R）")
-            - [Chapter 2（R）](?file=04-现代/01-祝烛岑/02-过去/03-非分/02-Chapter 2（R） "Chapter 2（R）")
-        - **镇压**
-            - [Chapter 1](?file=04-现代/01-祝烛岑/02-过去/04-镇压/01-Chapter 1 "Chapter 1")
-            - [Chapter 2](?file=04-现代/01-祝烛岑/02-过去/04-镇压/02-Chapter 2 "Chapter 2")
-            - [Chapter 3](?file=04-现代/01-祝烛岑/02-过去/04-镇压/03-Chapter 3 "Chapter 3")
-            - [Chapter 4](?file=04-现代/01-祝烛岑/02-过去/04-镇压/04-Chapter 4 "Chapter 4")
-            - [Chapter 5](?file=04-现代/01-祝烛岑/02-过去/04-镇压/05-Chapter 5 "Chapter 5")
-            - [Chapter 6](?file=04-现代/01-祝烛岑/02-过去/04-镇压/06-Chapter 6 "Chapter 6")
+            - [抗拒睡眠](?file=04-现代/01-三人/05-PTSD/03-抗拒睡眠/01-抗拒睡眠 "抗拒睡眠")
+    - **舌烙印**
+        - [Chapter 1](?file=04-现代/01-三人/06-舌烙印/01-Chapter 1 "Chapter 1")
+        - [Chapter 2](?file=04-现代/01-三人/06-舌烙印/02-Chapter 2 "Chapter 2")
+        - [Chapter 3](?file=04-现代/01-三人/06-舌烙印/03-Chapter 3 "Chapter 3")
+        - [Chapter 4](?file=04-现代/01-三人/06-舌烙印/04-Chapter 4 "Chapter 4")
+        - [Chapter 5](?file=04-现代/01-三人/06-舌烙印/05-Chapter 5 "Chapter 5")
+        - [Chapter 6](?file=04-现代/01-三人/06-舌烙印/06-Chapter 6 "Chapter 6")
+        - [Chapter 7](?file=04-现代/01-三人/06-舌烙印/07-Chapter 7 "Chapter 7")
+        - [Chapter 8](?file=04-现代/01-三人/06-舌烙印/08-Chapter 8 "Chapter 8")
+        - [Chapter 9](?file=04-现代/01-三人/06-舌烙印/09-Chapter 9 "Chapter 9")
+        - [Chapter 10](?file=04-现代/01-三人/06-舌烙印/10-Chapter 10 "Chapter 10")
+    - **精神操控**
+        - [Chapter 1](?file=04-现代/01-三人/07-精神操控/01-Chapter 1 "Chapter 1")
+        - [Chapter 2](?file=04-现代/01-三人/07-精神操控/02-Chapter 2 "Chapter 2")
+        - [Chapter 3](?file=04-现代/01-三人/07-精神操控/03-Chapter 3 "Chapter 3")
+        - [Chapter 4](?file=04-现代/01-三人/07-精神操控/04-Chapter 4 "Chapter 4")
+        - [Chapter 5](?file=04-现代/01-三人/07-精神操控/05-Chapter 5 "Chapter 5")
+        - [Chapter 6](?file=04-现代/01-三人/07-精神操控/06-Chapter 6 "Chapter 6")
+        - [Chapter 7](?file=04-现代/01-三人/07-精神操控/07-Chapter 7 "Chapter 7")
+        - [Chapter 8](?file=04-现代/01-三人/07-精神操控/08-Chapter 8 "Chapter 8")
+        - [Chapter 9](?file=04-现代/01-三人/07-精神操控/09-Chapter 9 "Chapter 9")
+        - [Chapter 10](?file=04-现代/01-三人/07-精神操控/10-Chapter 10 "Chapter 10")
+        - [Chapter 11](?file=04-现代/01-三人/07-精神操控/11-Chapter 11 "Chapter 11")
+        - [Chapter 12](?file=04-现代/01-三人/07-精神操控/12-Chapter 12 "Chapter 12")
+        - [Chapter 13](?file=04-现代/01-三人/07-精神操控/13-Chapter 13 "Chapter 13")
+        - [Chapter 14](?file=04-现代/01-三人/07-精神操控/14-Chapter 14 "Chapter 14")
+        - [Chapter 15](?file=04-现代/01-三人/07-精神操控/15-Chapter 15 "Chapter 15")
+        - [Chapter 16](?file=04-现代/01-三人/07-精神操控/16-Chapter 16 "Chapter 16")
+    - **花吐症**
+        - [祝1](?file=04-现代/01-三人/08-花吐症/01-祝1 "祝1")
+        - [祝2](?file=04-现代/01-三人/08-花吐症/02-祝2 "祝2")
+        - [祝3](?file=04-现代/01-三人/08-花吐症/03-祝3 "祝3")
+        - [祝4](?file=04-现代/01-三人/08-花吐症/04-祝4 "祝4")
+        - [烛1](?file=04-现代/01-三人/08-花吐症/05-烛1 "烛1")
+        - [烛2](?file=04-现代/01-三人/08-花吐症/06-烛2 "烛2")
+        - [烛3](?file=04-现代/01-三人/08-花吐症/07-烛3 "烛3")
+        - [烛4](?file=04-现代/01-三人/08-花吐症/08-烛4 "烛4")
+        - [烛5](?file=04-现代/01-三人/08-花吐症/09-烛5 "烛5")
+    - **习惯**
+        - [习惯1](?file=04-现代/01-三人/09-习惯/01-习惯1 "习惯1")
+        - [习惯2](?file=04-现代/01-三人/09-习惯/02-习惯2 "习惯2")
+        - [习惯3](?file=04-现代/01-三人/09-习惯/03-习惯3 "习惯3")
+        - [习惯4](?file=04-现代/01-三人/09-习惯/04-习惯4 "习惯4")
+        - [习惯5](?file=04-现代/01-三人/09-习惯/05-习惯5 "习惯5")
+        - [习惯6](?file=04-现代/01-三人/09-习惯/06-习惯6 "习惯6")
+    - **生病**
+        - [忍痛1](?file=04-现代/01-三人/10-生病/01-忍痛1 "忍痛1")
+        - [忍痛2](?file=04-现代/01-三人/10-生病/02-忍痛2 "忍痛2")
+        - [发烧·过去](?file=04-现代/01-三人/10-生病/03-发烧·过去 "发烧·过去")
+    - **非分**
+        - [非分1（R）](?file=04-现代/01-三人/11-非分/01-非分1（R） "非分1（R）")
+        - [非分2（R）](?file=04-现代/01-三人/11-非分/02-非分2（R） "非分2（R）")
+    - **囚禁**
+        - [祝](?file=04-现代/01-三人/12-囚禁/01-祝 "祝")
 - **贺祝**
     - **药物放置**
         - [Chapter 1](?file=04-现代/02-贺祝/01-药物放置/01-Chapter 1 "Chapter 1")
         - [Chapter 2](?file=04-现代/02-贺祝/01-药物放置/02-Chapter 2 "Chapter 2")
         - [Chapter 3](?file=04-现代/02-贺祝/01-药物放置/03-Chapter 3 "Chapter 3")
     - **过去**
-- **贺祝烛岑**
+- **贺**
     - **口相连**
-        - [Chapter 1（R）](?file=04-现代/03-贺祝烛岑/01-口相连/01-Chapter 1（R） "Chapter 1（R）")
+        - [Chapter 1（R）](?file=04-现代/03-贺/01-口相连/01-Chapter 1（R） "Chapter 1（R）")
 - **容**
 
 ##### pc
 - **NBD**
     - **非分**
-        - [Chapter 1（R）](?file=05-pc/01-NBD/01-非分/01-Chapter 1（R） "Chapter 1（R）")
-        - [Chapter 2（R）](?file=05-pc/01-NBD/01-非分/02-Chapter 2（R） "Chapter 2（R）")
+        - [安井（R）](?file=05-pc/01-NBD/01-非分/01-安井（R） "安井（R）")
+        - [柊（R）](?file=05-pc/01-NBD/01-非分/02-柊（R） "柊（R）")
+    - **花吐症**
+        - [柊](?file=05-pc/01-NBD/02-花吐症/01-柊 "柊")
+        - [安井](?file=05-pc/01-NBD/02-花吐症/02-安井 "安井")
